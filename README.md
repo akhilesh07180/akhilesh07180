@@ -1,60 +1,77 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0284c7&height=230&section=header&text=Akhilesh%20Sharma&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MERN%20Developer%20%7C%20DevOps%20%26%20Cloud%20Enthusiast&descAlignY=59&descSize=17" width="100%" alt="Akhilesh Sharma" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0284c7&height=230&section=header&text=Akhilesh%20Sharma&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DevOps%20Engineer%20%7C%20Kubernetes%20%7C%20GitOps%20%7C%20AWS&descAlignY=59&descSize=17" width="100%" alt="Akhilesh Sharma" />
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/MERN-Developer-0284c7?style=for-the-badge&logo=react&logoColor=white" alt="MERN Developer" />
+  <img src="https://img.shields.io/badge/DevOps-Engineer-0284c7?style=for-the-badge&logo=kubernetes&logoColor=white" alt="DevOps Engineer" />
   <a href="https://github.com/akhilesh07180?tab=repositories">
-    <img src="https://img.shields.io/badge/Open%20to-DevOps%20%26%20Backend%20Roles-0f172a?style=for-the-badge&logo=githubactions&logoColor=white" alt="Open to DevOps and Backend Roles" />
+    <img src="https://img.shields.io/badge/Open%20to-DevOps%20%26%20Platform%20Roles-0f172a?style=for-the-badge&logo=githubactions&logoColor=white" alt="Open to DevOps and Platform Roles" />
   </a>
 </div>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1200&color=0284C7&center=true&vCenter=true&width=700&lines=Building+products+end-to-end;Automating+deployments+with+k3s+%26+Argo+CD;Shipping+with+React%2C+Next.js+%26+Node.js;Learning+DevOps+%26+Platform+Engineering" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1200&color=0284C7&center=true&vCenter=true&width=700&lines=Building+CI%2FCD+pipelines+with+GitHub+Actions+%26+Jenkins;Delivering+GitOps+releases+with+Argo+CD+%26+Argo+Rollouts;Running+production+workloads+on+K3s+%26+AWS;Provisioning+infrastructure+with+Terraform+%26+Ansible" alt="Typing SVG" />
   </a>
 </div>
 
 ## About Me
 
-I'm a MERN stack developer moving deeper into DevOps and platform engineering. I enjoy owning the full path from interface to production: building the application, containerizing it, and shipping it through an automated, reliable delivery pipeline.
+I'm a DevOps Engineer with 3.5 years of hands-on ownership across production infrastructure, CI/CD and cloud operations for four independently deployed applications serving ~5K users (~2K concurrent). I combine infrastructure depth with full-stack Node.js, React and MongoDB experience to diagnose and resolve production issues across application and platform layers.
 
-- Build and ship **full-stack web products** from UI to production.
-- Run a self-managed **k3s** cluster with **Argo CD, GitHub Actions, AWS ECR, Helm, Envoy Gateway and cert-manager**.
-- Interested in **Kubernetes, GitOps, cloud infrastructure, observability and backend systems**.
-- Open to **mid-level DevOps, Platform and Backend** opportunities.
+- Own production infrastructure, release lifecycle and reliability for multiple applications.
+- Run a self-managed **K3s** cluster with **Argo CD and Argo Rollouts**, delivering canary and blue-green deployments with automated rollback.
+- Build CI/CD pipelines with **GitHub Actions and Jenkins**, including DevSecOps gates with **SonarQube, OWASP Dependency Check and Trivy**.
+- Provision AWS infrastructure with **Terraform** and manage servers with **Ansible**.
+- Monitor applications with **Prometheus and Grafana**, and automate **MongoDB backup and restore** to private AWS S3.
+- Open to **DevOps, Platform and Backend** opportunities.
 
 ## Tech Stack
 
-**Frontend**
+**Cloud & Networking**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![EC2](https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white)
+![S3](https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
+![IAM](https://img.shields.io/badge/IAM-DD344C?style=flat-square&logo=amazoniam&logoColor=white)
+![ECR](https://img.shields.io/badge/ECR-FF9900?style=flat-square&logo=amazonecs&logoColor=white)
+![Route 53](https://img.shields.io/badge/Route%2053-8C4FFF?style=flat-square&logo=amazonroute53&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![PM2](https://img.shields.io/badge/PM2-2B037A?style=flat-square&logo=pm2&logoColor=white)
 
-**Backend**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square&logo=fastapi&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
-
-**DevOps & Cloud**
+**Containers & Orchestration**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![k3s](https://img.shields.io/badge/k3s-FFC61C?style=flat-square&logo=k3s&logoColor=black)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
 ![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
+![Argo Rollouts](https://img.shields.io/badge/Argo_Rollouts-EF7B4D?style=flat-square&logo=argo&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
+
+**CI/CD & DevSecOps**
+
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
+![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aquasecurity&logoColor=white)
+![GitOps](https://img.shields.io/badge/GitOps-0f172a?style=flat-square&logo=git&logoColor=white)
+
+**Infrastructure as Code & Observability**
+
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+
+**Development & Databases**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 ## Public Projects
 
@@ -65,10 +82,37 @@ I'm a MERN stack developer moving deeper into DevOps and platform engineering. I
 | [**Chat App in React & Node**](https://github.com/akhilesh07180/chat-app-in-react-node) | Full-stack chat application with client and server | React, Node.js |
 | [**RightToFashion MERN**](https://github.com/akhilesh07180/righttofashion-mern) | MERN stack e-commerce application | React, Node.js, Express, MongoDB |
 
+## Private Production Projects
+
+Internal applications built and operated at Razor Infotech (source code is private).
+
+### HRMS — Blue-Green Deployment & GitOps Platform
+
+- Built a GitHub Actions CI/CD pipeline automating checkout, linting, tests, SonarQube, OWASP Dependency Check, Trivy image scanning, AWS ECR publishing and GitOps manifest updates.
+- Implemented Argo CD auto-sync and blue-green deployments via Kubernetes Service-selector switching, with Prometheus-backed AnalysisTemplates triggering automated rollbacks on error-rate spikes, latency or health-check failures.
+- **Stack:** K3s, GitHub Actions, Argo CD, Argo Rollouts, Prometheus, AWS ECR, Node.js, React, MongoDB
+
+### Dial-Track — Canary Release & DevSecOps Pipeline
+
+- Built a Jenkins CI/CD pipeline covering code quality, dependency and container vulnerability gates (SonarQube, OWASP, Trivy), Docker builds and ECR image publishing with GitOps tag updates.
+- Configured progressive canary rollouts (10% → 20% → 50% → 100%) with Argo Rollouts, backed by Prometheus and Grafana alerting for application health, infrastructure load and database latency.
+- **Stack:** K3s, Jenkins, SonarQube, OWASP, Trivy, Argo CD, Argo Rollouts, Prometheus, Grafana, AWS ECR
+
+### Internal Admin Panel — Release Control Plane, Observability & DR Hub
+
+- Operated the internal Admin Panel's Jenkins and Argo Rollouts canary pipeline, integrating gated canary promotion controls directly into the Admin Panel UI.
+- Embedded Prometheus and Grafana operational metrics plus AWS S3 MongoDB backup URI and recovery access into the Admin Panel for faster incident response and restore checks.
+- **Stack:** Jenkins, Argo Rollouts, Prometheus, Grafana, AWS S3, Shell Scripting, Node.js, React, MongoDB
+
+### CRM — Blue-Green Delivery
+
+- Managed GitHub Actions CI/CD, blue-green GitOps delivery and production support for the CRM application alongside the HRMS, Dial-Track and Admin Panel workloads.
+- **Stack:** K3s, GitHub Actions, Argo CD, Argo Rollouts, AWS ECR, Node.js, React, MongoDB
+
 ## Currently
 
-- Improving my production platform with stronger **observability, security and recovery** practices.
-- Learning **Prometheus, Grafana, Loki and Kubernetes security**.
+- Strengthening production platforms with **observability, security and disaster recovery** practices.
+- Building and maintaining **GitOps release workflows** with automated rollback.
 - Looking for opportunities to contribute to **open-source DevOps and platform tooling**.
 
 ## GitHub Stats
