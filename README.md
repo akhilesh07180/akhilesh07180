@@ -73,41 +73,12 @@ I'm a DevOps Engineer with 3.5 years of hands-on ownership across production inf
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-## Public Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**AWS S3 Private File**](https://github.com/akhilesh07180/aws-s3-private-file) | Client and server example for handling private files with Amazon S3 | Node.js, AWS S3 |
-| [**Image Converter to WebP**](https://github.com/akhilesh07180/image-converter-to-webp) | Web app for converting images to WebP | React, Node.js |
-| [**Chat App in React & Node**](https://github.com/akhilesh07180/chat-app-in-react-node) | Full-stack chat application with client and server | React, Node.js |
-| [**RightToFashion MERN**](https://github.com/akhilesh07180/righttofashion-mern) | MERN stack e-commerce application | React, Node.js, Express, MongoDB |
-
 ## Private Production Projects
 
-Internal applications built and operated at Razor Infotech (source code is private).
-
-### HRMS — Blue-Green Deployment & GitOps Platform
-
-- Built a GitHub Actions CI/CD pipeline automating checkout, linting, tests, SonarQube, OWASP Dependency Check, Trivy image scanning, AWS ECR publishing and GitOps manifest updates.
-- Implemented Argo CD auto-sync and blue-green deployments via Kubernetes Service-selector switching, with Prometheus-backed AnalysisTemplates triggering automated rollbacks on error-rate spikes, latency or health-check failures.
-- **Stack:** K3s, GitHub Actions, Argo CD, Argo Rollouts, Prometheus, AWS ECR, Node.js, React, MongoDB
-
-### Dial-Track — Canary Release & DevSecOps Pipeline
-
-- Built a Jenkins CI/CD pipeline covering code quality, dependency and container vulnerability gates (SonarQube, OWASP, Trivy), Docker builds and ECR image publishing with GitOps tag updates.
-- Configured progressive canary rollouts (10% → 20% → 50% → 100%) with Argo Rollouts, backed by Prometheus and Grafana alerting for application health, infrastructure load and database latency.
-- **Stack:** K3s, Jenkins, SonarQube, OWASP, Trivy, Argo CD, Argo Rollouts, Prometheus, Grafana, AWS ECR
-
-### Internal Admin Panel — Release Control Plane, Observability & DR Hub
-
-- Operated the internal Admin Panel's Jenkins and Argo Rollouts canary pipeline, integrating gated canary promotion controls directly into the Admin Panel UI.
-- Embedded Prometheus and Grafana operational metrics plus AWS S3 MongoDB backup URI and recovery access into the Admin Panel for faster incident response and restore checks.
-- **Stack:** Jenkins, Argo Rollouts, Prometheus, Grafana, AWS S3, Shell Scripting, Node.js, React, MongoDB
-
-### CRM — Blue-Green Delivery
-
-- Managed GitHub Actions CI/CD, blue-green GitOps delivery and production support for the CRM application alongside the HRMS, Dial-Track and Admin Panel workloads.
-- **Stack:** K3s, GitHub Actions, Argo CD, Argo Rollouts, AWS ECR, Node.js, React, MongoDB
+- **HRMS**
+- **Dial-Track**
+- **Internal Admin Panel**
+- **CRM**
 
 ## Currently
 
