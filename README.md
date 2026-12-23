@@ -75,10 +75,30 @@ I'm a DevOps Engineer with 3.5 years of hands-on ownership across production inf
 
 ## Private Production Projects
 
-- **HRMS**
-- **Dial-Track**
-- **Internal Admin Panel**
-- **CRM**
+Internal applications built and operated at Razor Infotech (source code is private).
+
+### HRMS — Blue-Green Deployment & GitOps Platform
+
+- Built a GitHub Actions CI/CD pipeline automating checkout, linting, tests, SonarQube, OWASP Dependency Check, Trivy image scanning, AWS ECR publishing and GitOps manifest updates.
+- Implemented Argo CD auto-sync and blue-green deployments via Kubernetes Service-selector switching, with Prometheus-backed AnalysisTemplates triggering automated rollbacks on error-rate spikes, latency or health-check failures.
+- **Stack:** K3s, GitHub Actions, Argo CD, Argo Rollouts, Prometheus, AWS ECR, Node.js, React, MongoDB
+
+### Dial-Track — Canary Release & DevSecOps Pipeline
+
+- Built a Jenkins CI/CD pipeline covering code quality, dependency and container vulnerability gates (SonarQube, OWASP, Trivy), Docker builds and ECR image publishing with GitOps tag updates.
+- Configured progressive canary rollouts (10% → 20% → 50% → 100%) with Argo Rollouts, backed by Prometheus and Grafana alerting for application health, infrastructure load and database latency.
+- **Stack:** K3s, Jenkins, SonarQube, OWASP, Trivy, Argo CD, Argo Rollouts, Prometheus, Grafana, AWS ECR
+
+### Internal Admin Panel — Release Control Plane, Observability & DR Hub
+
+- Operated the internal Admin Panel's Jenkins and Argo Rollouts canary pipeline, integrating gated canary promotion controls directly into the Admin Panel UI.
+- Embedded Prometheus and Grafana operational metrics plus AWS S3 MongoDB backup URI and recovery access into the Admin Panel for faster incident response and restore checks.
+- **Stack:** Jenkins, Argo Rollouts, Prometheus, Grafana, AWS S3, Shell Scripting, Node.js, React, MongoDB
+
+### CRM — Blue-Green Delivery
+
+- Managed GitHub Actions CI/CD, blue-green GitOps delivery and production support for the CRM application alongside the HRMS, Dial-Track and Admin Panel workloads.
+- **Stack:** K3s, GitHub Actions, Argo CD, Argo Rollouts, AWS ECR, Node.js, React, MongoDB
 
 ## Currently
 
