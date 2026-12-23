@@ -11,7 +11,7 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1200&color=0284C7&center=true&vCenter=true&width=700&lines=Building+CI%2FCD+pipelines+with+GitHub+Actions+%26+Jenkins;Delivering+GitOps+releases+with+Argo+CD+%26+Argo+Rollouts;Running+production+workloads+on+K3s+%26+AWS;Provisioning+infrastructure+with+Terraform+%26+Ansible" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1200&color=0284C7&center=true&vCenter=true&width=700&lines=Building+CI%2FCD+pipelines+with+GitHub+Actions+%26+Jenkins;Delivering+GitOps+releases+with+Argo+CD+%26+Argo+Rollouts;Running+production+workloads+on+Kubernetes+%26+AWS;Provisioning+infrastructure+with+Terraform+%26+Ansible" alt="Typing SVG" />
   </a>
 </div>
 
@@ -20,7 +20,7 @@
 I'm a DevOps Engineer with 3.5 years of hands-on ownership across production infrastructure, CI/CD and cloud operations for four independently deployed applications serving ~5K users (~2K concurrent). I combine infrastructure depth with full-stack Node.js, React and MongoDB experience to diagnose and resolve production issues across application and platform layers.
 
 - Own production infrastructure, release lifecycle and reliability for multiple applications.
-- Run a self-managed **K3s** cluster with **Argo CD and Argo Rollouts**, delivering canary and blue-green deployments with automated rollback.
+- Run a self-managed **Kubernetes** cluster with **Argo CD and Argo Rollouts**, delivering canary and blue-green deployments with automated rollback.
 - Build CI/CD pipelines with **GitHub Actions and Jenkins**, including DevSecOps gates with **SonarQube, OWASP Dependency Check and Trivy**.
 - Provision AWS infrastructure with **Terraform** and manage servers with **Ansible**.
 - Monitor applications with **Prometheus and Grafana**, and automate **MongoDB backup and restore** to private AWS S3.
@@ -45,7 +45,6 @@ I'm a DevOps Engineer with 3.5 years of hands-on ownership across production inf
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![k3s](https://img.shields.io/badge/k3s-FFC61C?style=flat-square&logo=k3s&logoColor=black)
 ![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
 ![Argo Rollouts](https://img.shields.io/badge/Argo_Rollouts-EF7B4D?style=flat-square&logo=argo&logoColor=white)
 ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
@@ -81,13 +80,13 @@ Internal applications built and operated at Razor Infotech (source code is priva
 
 - Built a GitHub Actions CI/CD pipeline automating checkout, linting, tests, SonarQube, OWASP Dependency Check, Trivy image scanning, AWS ECR publishing and GitOps manifest updates.
 - Implemented Argo CD auto-sync and blue-green deployments via Kubernetes Service-selector switching, with Prometheus-backed AnalysisTemplates triggering automated rollbacks on error-rate spikes, latency or health-check failures.
-- **Stack:** K3s, GitHub Actions, Argo CD, Argo Rollouts, Prometheus, AWS ECR, Node.js, React, MongoDB
+- **Stack:** Kubernetes, GitHub Actions, Argo CD, Argo Rollouts, Prometheus, AWS ECR, Node.js, React, MongoDB
 
 ### Dial-Track — Canary Release & DevSecOps Pipeline
 
 - Built a Jenkins CI/CD pipeline covering code quality, dependency and container vulnerability gates (SonarQube, OWASP, Trivy), Docker builds and ECR image publishing with GitOps tag updates.
 - Configured progressive canary rollouts (10% → 20% → 50% → 100%) with Argo Rollouts, backed by Prometheus and Grafana alerting for application health, infrastructure load and database latency.
-- **Stack:** K3s, Jenkins, SonarQube, OWASP, Trivy, Argo CD, Argo Rollouts, Prometheus, Grafana, AWS ECR
+- **Stack:** Kubernetes, Jenkins, SonarQube, OWASP, Trivy, Argo CD, Argo Rollouts, Prometheus, Grafana, AWS ECR
 
 ### Internal Admin Panel — Release Control Plane, Observability & DR Hub
 
@@ -98,7 +97,7 @@ Internal applications built and operated at Razor Infotech (source code is priva
 ### CRM — Blue-Green Delivery
 
 - Managed GitHub Actions CI/CD, blue-green GitOps delivery and production support for the CRM application alongside the HRMS, Dial-Track and Admin Panel workloads.
-- **Stack:** K3s, GitHub Actions, Argo CD, Argo Rollouts, AWS ECR, Node.js, React, MongoDB
+- **Stack:** Kubernetes, GitHub Actions, Argo CD, Argo Rollouts, AWS ECR, Node.js, React, MongoDB
 
 ## Currently
 
