@@ -3,9 +3,7 @@
 </div>
 
 <div align="center">
-  <a href="https://merigun.in">
-    <img src="https://img.shields.io/badge/Building-Merigun-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Building Merigun" />
-  </a>
+  <img src="https://img.shields.io/badge/MERN-Developer-0284c7?style=for-the-badge&logo=react&logoColor=white" alt="MERN Developer" />
   <a href="https://github.com/akhilesh07180?tab=repositories">
     <img src="https://img.shields.io/badge/Open%20to-DevOps%20%26%20Backend%20Roles-0f172a?style=for-the-badge&logo=githubactions&logoColor=white" alt="Open to DevOps and Backend Roles" />
   </a>
@@ -21,7 +19,7 @@
 
 I'm a MERN stack developer moving deeper into DevOps and platform engineering. I enjoy owning the full path from interface to production: building the application, containerizing it, and shipping it through an automated, reliable delivery pipeline.
 
-- Currently building **Merigun** — a spiritual-practice tracker for web and Android.
+- Build and ship **full-stack web products** from UI to production.
 - Run a self-managed **k3s** cluster with **Argo CD, GitHub Actions, AWS ECR, Helm, Envoy Gateway and cert-manager**.
 - Interested in **Kubernetes, GitOps, cloud infrastructure, observability and backend systems**.
 - Open to **mid-level DevOps, Platform and Backend** opportunities.
@@ -58,20 +56,17 @@ I'm a MERN stack developer moving deeper into DevOps and platform engineering. I
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## Featured Projects
+## Public Projects
 
-| Project | What it does | Stack | Live |
-|---|---|---|---|
-| **Merigun** | Spiritual-practice tracker with tap counters, streaks, prayer library, group vows, reminders and payments | React 19, Vite PWA, Node.js, Express, MongoDB, Socket.IO, Razorpay, WhatsApp/Telegram | [Website](https://merigun.in) · [App](https://app.merigun.in) |
-| **GitOps Infrastructure** | Production delivery platform for multiple apps: CI builds, immutable images, GitOps sync, TLS, secrets and backups | k3s, Argo CD, GitHub Actions, AWS ECR/OIDC, Ansible, Helm, Envoy Gateway, cert-manager | Private source |
-| **Canvas** | Creative studio website running in production | Next.js, TypeScript, Tailwind CSS, Docker, k3s | [thecanvascreativity.com](https://thecanvascreativity.com) |
-| **DistanceExplore** | Places explorer with a Next.js frontend and MongoDB CRUD API | Next.js, TypeScript, MongoDB, Docker | [distanceexplore.com](https://distanceexplore.com) |
-
-**Merigun around the web:** [Instagram](https://www.instagram.com/merigunworks/) · [YouTube](https://www.youtube.com/@merigunworks) · [Facebook](https://www.facebook.com/merigunworks)
+| Project | Description | Stack |
+|---|---|---|
+| [**AWS S3 Private File**](https://github.com/akhilesh07180/aws-s3-private-file) | Client and server example for handling private files with Amazon S3 | Node.js, AWS S3 |
+| [**Image Converter to WebP**](https://github.com/akhilesh07180/image-converter-to-webp) | Web app for converting images to WebP | React, Node.js |
+| [**Chat App in React & Node**](https://github.com/akhilesh07180/chat-app-in-react-node) | Full-stack chat application with client and server | React, Node.js |
+| [**RightToFashion MERN**](https://github.com/akhilesh07180/righttofashion-mern) | MERN stack e-commerce application | React, Node.js, Express, MongoDB |
 
 ## Currently
 
-- Building and operating **Merigun** end to end.
 - Improving my production platform with stronger **observability, security and recovery** practices.
 - Learning **Prometheus, Grafana, Loki and Kubernetes security**.
 - Looking for opportunities to contribute to **open-source DevOps and platform tooling**.
