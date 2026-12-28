@@ -17,12 +17,12 @@
 
 ## About Me
 
-I'm a DevOps Engineer with 3.6 years of hands-on ownership across production infrastructure, CI/CD and cloud operations for four independently deployed applications serving ~5K users (~2K concurrent). I combine infrastructure depth with full-stack Node.js, React and MongoDB experience to diagnose and resolve production issues across application and platform layers.
+I'm a DevOps Engineer with 3.5+ years of hands-on ownership across production infrastructure, CI/CD and cloud operations for four independently deployed applications (HRMS, CRM, Dial-Track and Admin Panel) serving ~5K users (~4K active, ~2K concurrent). I combine infrastructure depth with full-stack Node.js, React and MongoDB experience to diagnose and resolve production issues across application and platform layers.
 
-- Own production infrastructure, release lifecycle and reliability for multiple applications.
-- Run a self-managed **Kubernetes** cluster with **Argo CD and Argo Rollouts**, delivering canary and blue-green deployments with automated rollback.
+- Own production infrastructure, release lifecycle and reliability for four applications on a 2-node **K3s** cluster and Ubuntu VPS workloads.
+- Deliver GitOps releases with **Argo CD, Helm and Argo Rollouts**, including canary and blue-green deployments with Prometheus-backed automated rollback.
 - Build CI/CD pipelines with **GitHub Actions and Jenkins**, including DevSecOps gates with **SonarQube, OWASP Dependency Check and Trivy**.
-- Provision AWS infrastructure with **Terraform** and manage servers with **Ansible**.
+- Provision AWS infrastructure with **Terraform** (S3 remote backend + DynamoDB locking) and manage servers with **Ansible**.
 - Monitor applications with **Prometheus and Grafana**, and automate **MongoDB backup and restore** to private AWS S3.
 - Open to **DevOps, Platform and Backend** opportunities.
 
