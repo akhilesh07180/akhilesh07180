@@ -72,6 +72,12 @@ I'm a DevOps Engineer with 3.6 years of hands-on ownership across production inf
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
+## Public Portfolio Repositories
+
+- [**`k8s-gitops-platform`**](https://github.com/akhilesh07180/k8s-gitops-platform) — Multi-app Kubernetes GitOps platform (Argo CD App-of-Apps, Helm, Envoy Gateway, cert-manager, Prometheus + Grafana + Loki, NetworkPolicies, Ansible).
+- [**`aws-eks-terraform-platform`**](https://github.com/akhilesh07180/aws-eks-terraform-platform) — Modular Terraform for Multi-AZ AWS VPC, Amazon EKS (v1.31), IRSA, keyless GitHub OIDC + immutable ECR, and S3/DynamoDB remote state locking.
+- [**`devsecops-argo-rollouts`**](https://github.com/akhilesh07180/devsecops-argo-rollouts) — DevSecOps CI/CD pipeline (Trivy, SPDX SBOM, Cosign keyless signing, AWS OIDC) + Argo Rollouts canary with Prometheus `AnalysisTemplate` & `k6` automated rollback.
+
 ## Private Production Projects
 
 Internal applications built and operated at Razor Infotech (source code is private).
