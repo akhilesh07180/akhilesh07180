@@ -17,7 +17,7 @@
 
 ## About Me
 
-I'm a DevOps Engineer with 3.5 years of hands-on ownership across production infrastructure, CI/CD and cloud operations for four independently deployed applications serving ~5K users (~2K concurrent). I combine infrastructure depth with full-stack Node.js, React and MongoDB experience to diagnose and resolve production issues across application and platform layers.
+I'm a DevOps Engineer with 3.6 years of hands-on ownership across production infrastructure, CI/CD and cloud operations for four independently deployed applications serving ~5K users (~2K concurrent). I combine infrastructure depth with full-stack Node.js, React and MongoDB experience to diagnose and resolve production issues across application and platform layers.
 
 - Own production infrastructure, release lifecycle and reliability for multiple applications.
 - Run a self-managed **Kubernetes** cluster with **Argo CD and Argo Rollouts**, delivering canary and blue-green deployments with automated rollback.
