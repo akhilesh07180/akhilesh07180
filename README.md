@@ -17,7 +17,7 @@
 
 ## About Me
 
-I'm a DevOps Engineer with 3.5+ years of hands-on ownership across production infrastructure, CI/CD and cloud operations for four independently deployed applications (HRMS, CRM, Dial-Track and Admin Panel) serving ~5K users (~4K active, ~2K concurrent). I diagnose and resolve production issues end-to-end across application and platform layers.
+I'm a DevOps Engineer with 3.5+ years of hands-on ownership across production infrastructure, CI/CD and cloud operations for four independently deployed applications (HRMS, CRM, Dial-Track and Admin Panel). I diagnose and resolve production issues end-to-end across application and platform layers.
 
 - Own production infrastructure, release lifecycle and reliability for four applications on a 2-node **K3s** cluster and Ubuntu VPS workloads.
 - Deliver GitOps releases with **Argo CD, Helm and Argo Rollouts**, including canary and blue-green deployments with Prometheus-backed automated rollback.
