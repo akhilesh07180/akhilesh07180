@@ -17,14 +17,14 @@
 
 ## About Me
 
-I'm a DevOps Engineer with 3.5+ years of hands-on ownership across production infrastructure, CI/CD and cloud operations for four independently deployed applications (HRMS, CRM, Dial-Track and Admin Panel) serving ~5K users (~4K active, ~2K concurrent). I combine infrastructure depth with full-stack Node.js, React and MongoDB experience to diagnose and resolve production issues across application and platform layers.
+I'm a DevOps Engineer with 3.5+ years of hands-on ownership across production infrastructure, CI/CD and cloud operations for four independently deployed applications (HRMS, CRM, Dial-Track and Admin Panel) serving ~5K users (~4K active, ~2K concurrent). I diagnose and resolve production issues end-to-end across application and platform layers.
 
 - Own production infrastructure, release lifecycle and reliability for four applications on a 2-node **K3s** cluster and Ubuntu VPS workloads.
 - Deliver GitOps releases with **Argo CD, Helm and Argo Rollouts**, including canary and blue-green deployments with Prometheus-backed automated rollback.
 - Build CI/CD pipelines with **GitHub Actions and Jenkins**, including DevSecOps gates with **SonarQube, OWASP Dependency Check and Trivy**.
 - Provision AWS infrastructure with **Terraform** (S3 remote backend + DynamoDB locking) and manage servers with **Ansible**.
 - Monitor applications with **Prometheus and Grafana**, and automate **MongoDB backup and restore** to private AWS S3.
-- Open to **DevOps, Platform and Backend** opportunities.
+- Open to **DevOps and Platform** opportunities.
 
 ## Tech Stack
 
@@ -64,14 +64,6 @@ I'm a DevOps Engineer with 3.5+ years of hands-on ownership across production in
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 
-**Development & Databases**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
 ## Public Portfolio Repositories
 
 - [**`k8s-gitops-platform`**](https://github.com/akhilesh07180/k8s-gitops-platform) — Multi-app Kubernetes GitOps platform (Argo CD App-of-Apps, Helm, Envoy Gateway, cert-manager, Prometheus + Grafana + Loki, NetworkPolicies, Ansible).
@@ -86,7 +78,7 @@ Internal applications built and operated at Razor Infotech (source code is priva
 
 - Built a GitHub Actions CI/CD pipeline automating checkout, linting, tests, SonarQube, OWASP Dependency Check, Trivy image scanning, AWS ECR publishing and GitOps manifest updates.
 - Implemented Argo CD auto-sync and blue-green deployments via Kubernetes Service-selector switching, with Prometheus-backed AnalysisTemplates triggering automated rollbacks on error-rate spikes, latency or health-check failures.
-- **Stack:** Kubernetes, GitHub Actions, Argo CD, Argo Rollouts, Prometheus, AWS ECR, Node.js, React, MongoDB
+- **Stack:** Kubernetes, GitHub Actions, Argo CD, Argo Rollouts, Prometheus, AWS ECR
 
 ### Dial-Track — Canary Release & DevSecOps Pipeline
 
@@ -98,12 +90,12 @@ Internal applications built and operated at Razor Infotech (source code is priva
 
 - Operated the internal Admin Panel's Jenkins and Argo Rollouts canary pipeline, integrating gated canary promotion controls directly into the Admin Panel UI.
 - Embedded Prometheus and Grafana operational metrics plus AWS S3 MongoDB backup URI and recovery access into the Admin Panel for faster incident response and restore checks.
-- **Stack:** Jenkins, Argo Rollouts, Prometheus, Grafana, AWS S3, Shell Scripting, Node.js, React, MongoDB
+- **Stack:** Jenkins, Argo Rollouts, Prometheus, Grafana, AWS S3, Shell Scripting
 
 ### CRM — Blue-Green Delivery
 
 - Managed GitHub Actions CI/CD, blue-green GitOps delivery and production support for the CRM application alongside the HRMS, Dial-Track and Admin Panel workloads.
-- **Stack:** Kubernetes, GitHub Actions, Argo CD, Argo Rollouts, AWS ECR, Node.js, React, MongoDB
+- **Stack:** Kubernetes, GitHub Actions, Argo CD, Argo Rollouts, AWS ECR
 
 ## Currently
 
