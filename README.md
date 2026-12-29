@@ -111,13 +111,6 @@ Internal applications built and operated at Razor Infotech (source code is priva
 - Building and maintaining **GitOps release workflows** with automated rollback.
 - Looking for opportunities to contribute to **open-source DevOps and platform tooling**.
 
-## GitHub Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=akhilesh07180&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&include_all_commits=true&count_private=true" alt="Akhilesh's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akhilesh07180&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Top languages" />
-</div>
-
 <div align="center">
   <a href="https://github.com/akhilesh07180?tab=repositories">
     <img src="https://img.shields.io/badge/Explore%20my%20repositories-0284c7?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
