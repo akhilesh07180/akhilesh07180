@@ -68,7 +68,7 @@ I'm a DevOps Engineer with 3.5+ years of hands-on ownership across production in
 
 - [**`k8s-gitops-platform`**](https://github.com/akhilesh07180/k8s-gitops-platform) — Multi-app Kubernetes GitOps platform (Argo CD App-of-Apps, Helm, Envoy Gateway, cert-manager, Prometheus + Grafana + Loki, NetworkPolicies, Ansible).
 - [**`aws-eks-terraform-platform`**](https://github.com/akhilesh07180/aws-eks-terraform-platform) — Modular Terraform for Multi-AZ AWS VPC, Amazon EKS (v1.31), IRSA, keyless GitHub OIDC + immutable ECR, and S3/DynamoDB remote state locking.
-- [**`devsecops-argo-rollouts`**](https://github.com/akhilesh07180/devsecops-argo-rollouts) — DevSecOps CI/CD pipeline (Trivy, SPDX SBOM, Cosign keyless signing, AWS OIDC) + Argo Rollouts canary with Prometheus `AnalysisTemplate` & `k6` automated rollback.
+- [**`devsecops-argo-rollouts`**](https://github.com/akhilesh07180/devsecops-argo-rollouts) — DevSecOps CI/CD pipeline (Trivy, SPDX SBOM, AWS OIDC) + Argo Rollouts canary with Prometheus `AnalysisTemplate` & `k6` automated rollback.
 
 ## Private Production Projects
 
